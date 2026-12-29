@@ -1,5 +1,45 @@
 [
   {
+    "title": "이소라, 17년 만에 MBC라디오 DJ 복귀",
+    "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339424",
+    "date": "2026-12-29T13:14:35.000Z",
+    "source": "미디어오늘",
+    "category": "trend",
+    "thumbnail": null
+  },
+  {
+    "title": "靑 “대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐”",
+    "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339423",
+    "date": "2026-12-29T11:32:54.000Z",
+    "source": "미디어오늘",
+    "category": "digital",
+    "thumbnail": null
+  },
+  {
+    "title": "李대통령 “과도한 조직이기주의·억지주장엔 한 치의 흔들림도 없어야”",
+    "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339422",
+    "date": "2026-12-29T10:40:21.000Z",
+    "source": "미디어오늘",
+    "category": "trend",
+    "thumbnail": null
+  },
+  {
+    "title": "[BRANDEEP] AI가 추천한 소형가전 1위는 미닉스…질문·엔진별 언급 양상 달랐다",
+    "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=30208",
+    "date": "2026-12-29T09:47:59.000Z",
+    "source": "MadTimes",
+    "category": "ai",
+    "thumbnail": null
+  },
+  {
+    "title": "李대통령 “국민과 약속 지키는데 방해와 장애물이 너무 많다“",
+    "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339421",
+    "date": "2026-12-29T09:36:58.000Z",
+    "source": "미디어오늘",
+    "category": "trend",
+    "thumbnail": null
+  },
+  {
     "title": "드래프타입, 30억 원 규모 시리즈 B 투자 유치… AI 기반 옥외광고 사업 확대",
     "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=30206",
     "date": "2026-12-29T08:14:21.000Z",
@@ -14,6 +54,22 @@
     "source": "미디어오늘",
     "category": "trend",
     "thumbnail": null
+  },
+  {
+    "title": "[인공지능 시대의 디자인] 반려로봇 UX의 시대를 열다",
+    "link": "https://www.mobiinside.co.kr/2026/12/29/companion-robot-nonverbal-ux-design/",
+    "date": "2026-12-29T04:00:00.000Z",
+    "source": "MobiInside",
+    "category": "ai",
+    "thumbnail": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/18135222/autodraft-20261229-r2899-1.png"
+  },
+  {
+    "title": "[읽어두면 도움되는 커머스 아티클] 클릭률 높이는 메인 페이지 제작 with 쇼핑몰 위젯",
+    "link": "https://www.mobiinside.co.kr/2026/12/29/ecommerce-homepage-widget-clicks/",
+    "date": "2026-12-29T02:00:00.000Z",
+    "source": "MobiInside",
+    "category": "trend",
+    "thumbnail": "https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png"
   },
   {
     "title": "부산일보 “조희대 탄핵 반대, 부울경 대학가 점점 확산”",
@@ -70,6 +126,14 @@
     "source": "MadTimes",
     "category": "ai",
     "thumbnail": null
+  },
+  {
+    "title": "투자금 사용과 관리, 투자자는 무엇에 주목할까?",
+    "link": "https://www.mobiinside.co.kr/2026/12/29/startup-investor-financial-management-trust/",
+    "date": "2026-12-29T00:00:00.000Z",
+    "source": "MobiInside",
+    "category": "trend",
+    "thumbnail": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2021/02/23113929/%EC%A0%80%EC%9E%91%EA%B6%8C-%EC%9D%B4%EB%AF%B8%EC%A7%80-6.png"
   },
   {
     "title": "김민석 대표 징계청원 ‘기각’",
@@ -23214,93 +23278,5 @@
     "source": "미디어오늘",
     "category": "trend",
     "thumbnail": null
-  },
-  {
-    "title": "[마케터 필독] X 광고, 왜 지금 다시 주목해야 할까?",
-    "link": "https://www.mobiinside.co.kr/2026/09/30/x-ads-marketing-guide-2026/",
-    "date": "2026-09-30T04:15:00.000Z",
-    "source": "MobiInside",
-    "category": "trend",
-    "thumbnail": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/09/30105046/X-%EC%9C%A0%EC%A0%80.png"
-  },
-  {
-    "title": "[기묘한 커머스 이야기] 이케아는 과연 어디까지 작아지는 걸까요?",
-    "link": "https://www.mobiinside.co.kr/2026/09/30/ikea-small-format-store-strategy/",
-    "date": "2026-09-30T04:00:00.000Z",
-    "source": "MobiInside",
-    "category": "trend",
-    "thumbnail": "https://s.w.org/images/core/emoji/14.0.0/72x72/270f.png"
-  },
-  {
-    "title": "[오늘 읽는 마케팅] 협력광고, 클릭에서 끊겼던 리포트가 구매까지 보여줍니다",
-    "link": "https://www.mobiinside.co.kr/2026/09/30/retail-media-conversion-measurement/",
-    "date": "2026-09-30T02:00:00.000Z",
-    "source": "MobiInside",
-    "category": "trend",
-    "thumbnail": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/09/29102229/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-20-1024x683.png"
-  },
-  {
-    "title": "[브랜딥 인사이트] ‘프로틴’엔 식품 대기업, ‘단백질보충제’엔 헬스 전문… AI가 가른 두 개의 시장",
-    "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=29103",
-    "date": "2026-09-30T00:00:00.000Z",
-    "source": "MadTimes",
-    "category": "ai",
-    "thumbnail": null
-  },
-  {
-    "title": "[인터뷰] “좋아 보이는 아이디어와 좋은 아이디어는 다르다는 것을 배웠습니다” 김도윤",
-    "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=29090",
-    "date": "2026-09-30T00:00:00.000Z",
-    "source": "MadTimes",
-    "category": "trend",
-    "thumbnail": null
-  },
-  {
-    "title": "[해외 크리에이티브] “내 머릿속 목소리가 말을 건다” 서브웨이, ‘SUB의식’ 담은 새 광고 론칭",
-    "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=29080",
-    "date": "2026-09-30T00:00:00.000Z",
-    "source": "MadTimes",
-    "category": "ad",
-    "thumbnail": null
-  },
-  {
-    "title": "[해외 크리에이티브] “맥도날드가 ‘블루 록’ 세계로” 맥도날드 x BBDO 파리, 한정 메뉴·미니 만화 공개",
-    "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=29078",
-    "date": "2026-09-30T00:00:00.000Z",
-    "source": "MadTimes",
-    "category": "ad",
-    "thumbnail": null
-  },
-  {
-    "title": "[해외 크리에이티브] “신을 수 없는 신발로 드러낸 빈자리” 키즈캔·드로가5 ANZ, 아동 빈곤 조명",
-    "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=29075",
-    "date": "2026-09-30T00:00:00.000Z",
-    "source": "MadTimes",
-    "category": "ad",
-    "thumbnail": null
-  },
-  {
-    "title": "“마케터 64%는 AI 검색 맞춰 전략 바꿨다” GEO ‘매우 잘 안다’는 9%",
-    "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=29064",
-    "date": "2026-09-30T00:00:00.000Z",
-    "source": "MadTimes",
-    "category": "ai",
-    "thumbnail": null
-  },
-  {
-    "title": "“광고주 91%, 소셜 광고는 메타만 쓴다” 틱톡은 클릭·리드 비용 낮아",
-    "link": "https://www.madtimes.co.kr/news/articleView.html?idxno=29059",
-    "date": "2026-09-30T00:00:00.000Z",
-    "source": "MadTimes",
-    "category": "digital",
-    "thumbnail": null
-  },
-  {
-    "title": "[오늘의 소마코 콕] 아기 영상 하나로 농심 바나나킥 검색 325% | 소비자 콘텐츠는 ‘발견’이 아니라 ‘답장’할 때 자산이 된다",
-    "link": "https://www.mobiinside.co.kr/2026/09/30/brand-response-ugc-marketing/",
-    "date": "2026-09-30T00:00:00.000Z",
-    "source": "MobiInside",
-    "category": "trend",
-    "thumbnail": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/09/29095931/upload-1790558768628_o2u42m-768x496-1.jpg"
   }
 ]
